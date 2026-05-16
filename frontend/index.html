@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Utsav</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="page">
+
+    <header class="header">
+      <span class="logo">Sano</span>
+      <span class="tagline">Make your URL Short</span>
+    </header>
+
+    <main class="main">
+
+      <!-- Shorten Section -->
+      <section class="section">
+        <label class="section-label">shorten a link</label>
+        <div class="card shorten-card">
+          <div class="input-group">
+            <input
+              type="text"
+              id="urlInput"
+              placeholder="https://www.utsavshrestha101.com.np/"
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <button id="shortenBtn">Sano</button>
+          </div>
+          <p id="rateLimitMessage" class="rate-msg"></p>
+          <div id="result" class="result"></div>
+        </div>
+      </section>
+
+      <!-- Analytics Section -->
+      <section class="section">
+        <div class="section-header">
+          <label class="section-label">Analytics</label>
+          <button id="refreshBtn" class="refresh-btn">↻ refresh</button>
+        </div>
+
+        <div class="card analytics-card">
+          <div class="analytics-layout">
+
+            <div class="links-col">
+              <p class="col-title">your links</p>
+              <ul id="urlList" class="url-list"></ul>
+            </div>
+
+            <div class="chart-col">
+              <p class="col-title">click history</p>
+              <div class="chart-wrap">
+                <div class="chart-hint" id="chartHint">← select a link to view stats</div>
+                <canvas id="chart"></canvas>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
