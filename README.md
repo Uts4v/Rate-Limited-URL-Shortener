@@ -1,9 +1,24 @@
-# Sano url short, Rate-Limit and Analytics
+# Sano url shortener assesment with Rate-Limit and Analytics
 
+This is my assessment givem by grespr for fullstack developer intern 
 Fullstack url short builder assessment.
 
 - Backend: Django + SQLite
 - Frontend: vanilla HTML/CSS/JS and Chart.js
+
+## Personal Note
+
+This project was completed as part of the Grespr Full Stack Developer Internship assessment.
+
+While working on this project, I faced many new concepts because I am still learning Django development. Before this, I had mainly built a simple book-selling website called CoffBook, so building a rate-limited URL shortener with analytics, APIs, and Docker was completely new to me.
+
+At first, I did not understand how URL shortening, redirection, middleware, analytics tracking, and API communication worked together. Since the assessment duration was only 4 days, I had to learn and build at the same time. I spent time watching tutorials, reading documentation, experimenting with the code, and debugging errors step by step.
+
+The most challenging part for me was understanding the custom rate limiter middleware and how requests are processed in Django. I also learned how APIs work between frontend and backend using JSON and fetch requests, how click analytics can be tracked and grouped by date, and how Docker containers are used to run multiple services together.
+
+During development, I faced many issues such as routing problems, syntax errors, frontend-backend connection issues, Docker port conflicts, and analytics bugs. I managed them by testing each feature separately, checking logs carefully, and improving the project incrementally.
+
+Even though this project was challenging within the short time frame, it helped me learn a lot about Django, REST APIs, debugging, Docker, and full-stack application structure in a practical way.
 
 ## What it does
 -  creates a 6-character alias for a long URL
