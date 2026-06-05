@@ -1,4 +1,4 @@
-# Sano url shortener assesment with Rate-Limit and Analytics
+# Sano url shortener with Rate-Limit and Analytics
 
 This is my assessment givem by grespr for fullstack developer intern 
 Fullstack url short builder assessment.
